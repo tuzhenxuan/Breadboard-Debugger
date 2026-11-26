@@ -1,0 +1,15 @@
+path: /Users/tu/Downloads/Projects/breadboard-debugger/breadboard-debugger
+
+train: train/images/training
+val: train/images/val
+
+nc: 8
+names:
+  0: Breadboard
+  1: Capacitor
+  2: Component Leg
+  3: Diode
+  4: IC
+  5: Jumper
+  6: LED
+  7: Resistor

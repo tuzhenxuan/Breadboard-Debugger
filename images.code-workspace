@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../Yolo/Breadboard/images"
+		},
+		{
+			"path": "../../Yolo/Breadboard/labels"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
