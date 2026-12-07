@@ -1,0 +1,14 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+nc: 8
+names:
+  0: Breadboard
+  1: Capacitor
+  2: Component Leg
+  3: LED/Diode
+  4: IC
+  5: Jumper
+  6: Resistor
+  7: Arduino

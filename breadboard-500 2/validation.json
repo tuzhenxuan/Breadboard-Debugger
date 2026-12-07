@@ -1,0 +1,23 @@
+{
+  "paired_images": 500,
+  "decoded_images": 500,
+  "classes_present": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "splits": {
+    "train": 420,
+    "val": 40,
+    "test": 40
+  },
+  "known_source_family_overlap": 0,
+  "exact_image_overlap": 0,
+  "source_photo_groups": 168,
+  "photometric_variants": 332
+}

@@ -1,0 +1,46 @@
+{
+  "total_images": 500,
+  "splits": {
+    "train": 420,
+    "val": 40,
+    "test": 40
+  },
+  "source_photo_groups": 168,
+  "transforms": {
+    "original (resized only)": 168,
+    "photometric": 332
+  },
+  "instances": {
+    "train": {
+      "Breadboard": 422,
+      "Jumper": 2103,
+      "Capacitor": 635,
+      "LED/Diode": 1013,
+      "Component Leg": 7230,
+      "Resistor": 994,
+      "IC": 405,
+      "Arduino": 200
+    },
+    "val": {
+      "Resistor": 98,
+      "Component Leg": 668,
+      "Jumper": 184,
+      "Breadboard": 38,
+      "LED/Diode": 103,
+      "Capacitor": 57,
+      "IC": 34,
+      "Arduino": 17
+    },
+    "test": {
+      "Breadboard": 40,
+      "Component Leg": 602,
+      "Jumper": 188,
+      "Resistor": 105,
+      "Capacitor": 56,
+      "IC": 35,
+      "LED/Diode": 98,
+      "Arduino": 16
+    }
+  },
+  "seed": 20261125
+}

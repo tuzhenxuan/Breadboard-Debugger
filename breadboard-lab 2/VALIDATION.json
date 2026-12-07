@@ -1,0 +1,105 @@
+{
+  "circuit_unit_tests": 10,
+  "circuit_tests_passed": true,
+  "geometry_tests": [
+    "known midpoint homography",
+    "degenerate corners rejected"
+  ],
+  "javascript_syntax": "passed",
+  "python_syntax": "passed",
+  "browser_demo": [
+    "incorrect jumper flagged",
+    "supply-ground jumper path flagged",
+    "corrected jumper cleared issues"
+  ],
+  "photo_inference_http": {
+    "detections": [
+      {
+        "class": "Jumper",
+        "confidence": 0.881,
+        "box": [
+          523.23,
+          69.47,
+          675.89,
+          182.57
+        ]
+      },
+      {
+        "class": "Component Leg",
+        "confidence": 0.847,
+        "box": [
+          404.57,
+          184.9,
+          454.51,
+          233.57
+        ]
+      },
+      {
+        "class": "Breadboard",
+        "confidence": 0.748,
+        "box": [
+          100.14,
+          0.0,
+          615.85,
+          429.53
+        ]
+      },
+      {
+        "class": "Diode",
+        "confidence": 0.648,
+        "box": [
+          218.2,
+          94.44,
+          242.09,
+          146.17
+        ]
+      },
+      {
+        "class": "Diode",
+        "confidence": 0.574,
+        "box": [
+          523.44,
+          135.61,
+          547.39,
+          181.32
+        ]
+      },
+      {
+        "class": "Component Leg",
+        "confidence": 0.531,
+        "box": [
+          313.13,
+          176.58,
+          368.52,
+          217.21
+        ]
+      },
+      {
+        "class": "Component Leg",
+        "confidence": 0.513,
+        "box": [
+          297.99,
+          161.83,
+          304.87,
+          202.42
+        ]
+      }
+    ],
+    "width": 678,
+    "height": 452,
+    "elapsedMs": 2620,
+    "classes": [
+      "Breadboard",
+      "Capacitor",
+      "Component Leg",
+      "Diode",
+      "IC",
+      "Jumper",
+      "LED",
+      "Resistor"
+    ]
+  },
+  "webcam_hardware": "not tested",
+  "browser_upload": "chooser automation stalled; not verified",
+  "new_dataset_training": "not performed; included model is original user checkpoint"
+}
